@@ -11,8 +11,11 @@ A la hora de elegir los componentes hemos tenido en cuenta cuatro aspectos princ
 
 | Componente | Modelo | Cantidad | Precio (€) | Enlace |
 |---|---|---|---|---|
-| Intel Core i5 | 13400F | 1 | 335€ |[Intel core i5-13400f](https://www.pccomponentes.com/procesador-intel-core-i5-13400f-2-5-ghz-4-6-ghz) |
-|Placa base MSI PRO| B760M-P| 1 |95,95€| [Placa base MSI PRO B760M-P](https://www.pccomponentes.com/msi-pro-b760m-p-ddr4) |
+| Procesador | i5-13400F | 1 | 335€ |[Intel core i5-13400f](https://www.pccomponentes.com/procesador-intel-core-i5-13400f-2-5-ghz-4-6-ghz) |
+|Placa base | MSI PRO B760M-P| 1 |95,95€| [Placa base MSI PRO B760M-P](https://www.pccomponentes.com/msi-pro-b760m-p-ddr4) |
+|RAM| Corsair Vengeance LPX DDR4 3200MHz | 1 | 171,99 € | [Corsair Vengeance LPX DDR4 3200hz ](https://www.pccomponentes.com/corsair-vengeance-lpx-ddr4-3200-pc4-25600-16gb-2x8gb-cl16-negro) |
+|Fuente de alimentación | Corsair CX650 650 W 80 Plus Bronze | 1 | 59,99€ | [Corsair CX650 650 w 80 Plus Bronze ](https://www.pccomponentes.com/corsair-cx650-650-w-80-plus-bronze)
+| Tarjeta grafica| Asus Dual GeForce RTX 3060 OC V2 12GB GDDR6  | 1 | 459,99€ | [Asus Dual GeForce RTX 3060 OC V2 12GB GDDR6 ](https://www.pccomponentes.com/asus-dual-geforce-rtx-3060-oc-edition-v2-12gb-gddr6) |
 | | | | **Total:** | |
 
 ## Justificación de cada componente
