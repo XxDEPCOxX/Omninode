@@ -60,7 +60,7 @@ Otro aspecto importante es su conexión Ethernet de 2,5 GbE, que supera el requi
 
 Su formato Micro-ATX también facilita la instalación dentro de nuestra caja.
 
-![Placa base](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Placa%20base%20MSI%20PRO%20B760M-P%20DDR4.webp)
+![Placa base](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Placa%20base%20MSI%20PRO%20B760M-P%20DDR4-Photoroom.png)
 
 ### 3.3. Memoria RAM: Corsair Vengeance LPX DDR4 3200 MHz (16 GB)
 
