@@ -74,7 +74,7 @@ Sin embargo, nuestros requisitos mínimos establecen 32 GB de memoria RAM y la c
 
 Nuestra intención es alcanzar los 32 GB como primera mejora y valorar posteriormente los 64 GB si las necesidades del proyecto lo requieren.
 
-![Mamorai](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Placa%20base%20MSI%20PRO%20B760M-P%20DDR4.webp)
+![Mamorai](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Memoria%20RAM%20Corsair%20Vengeance%20LPX%20DDR4%203200%20Hz.png)
 
 ### 3.4. Fuente de alimentación: Corsair CX650 650 W 80 Plus Bronze
 
