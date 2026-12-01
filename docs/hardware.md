@@ -16,6 +16,8 @@ A la hora de elegir los componentes hemos tenido en cuenta cuatro aspectos princ
 |RAM| Corsair Vengeance LPX DDR4 3200MHz | 1 | 171,99 € | [Corsair Vengeance LPX DDR4 3200hz ](https://www.pccomponentes.com/corsair-vengeance-lpx-ddr4-3200-pc4-25600-16gb-2x8gb-cl16-negro) |
 |Fuente de alimentación | Corsair CX650 650 W 80 Plus Bronze | 1 | 59,99€ | [Corsair CX650 650 w 80 Plus Bronze ](https://www.pccomponentes.com/corsair-cx650-650-w-80-plus-bronze)
 | Tarjeta grafica| Asus Dual GeForce RTX 3060 OC V2 12GB GDDR6  | 1 | 459,99€ | [Asus Dual GeForce RTX 3060 OC V2 12GB GDDR6 ](https://www.pccomponentes.com/asus-dual-geforce-rtx-3060-oc-edition-v2-12gb-gddr6) |
+| Case | Tempest Airflow Umbra ARGB ATX | 1 | 53,99€ | [Tempest Airflow Umbra ARGB ATX](https://www.pccomponentes.com/torre-pc-tempest-airflow-umbra-rgb-atx-negra) |
+| Refrigeración | Nfortec Hydrus V2 120 | 1 | 40,99€ | [Nfortec Hydrus V2 120](https://www.pccomponentes.com/nfortec-hydrus-v2-120-blue-kit-de-refrigeracion-liquida?srsltid=AYCX9vLRY0rw74YUbYlBoeyytJrArWIojLsrKS787lelSXFPiSw57Z6t) |
 | | | | **Total:** | |
 
 ## Justificación de cada componente
