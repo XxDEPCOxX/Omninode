@@ -19,7 +19,7 @@ A la hora de elegir los componentes hemos tenido en cuenta cuatro aspectos princ
 | Case | Tempest Airflow Umbra ARGB ATX | 1 | 53,99€ | [Tempest Airflow Umbra ARGB ATX](https://www.pccomponentes.com/torre-pc-tempest-airflow-umbra-rgb-atx-negra) |
 | Refrigeración | Nfortec Hydrus V2 120 | 1 | 40,99€ | [Nfortec Hydrus V2 120](https://www.pccomponentes.com/nfortec-hydrus-v2-120-blue-kit-de-refrigeracion-liquida?srsltid=AYCX9vLRY0rw74YUbYlBoeyytJrArWIojLsrKS787lelSXFPiSw57Z6t) |
 | Almacenamiento | Kingston NV3 500GB SSD | 1 | 95,99€ | [Kingston NV3 500GB SSD](https://www.pccomponentes.com/disco-duro-kingston-nv3-500gb-ssd-m-2-nvme-2280-pcie-4-0-3d-nand) |
-| | | | **Total:** | |
+| | | | **Total: 1311,89€** | |
 
 ## Justificación de cada componente
 
