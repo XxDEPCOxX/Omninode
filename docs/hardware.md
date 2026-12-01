@@ -47,6 +47,9 @@ Su potencia base es de 65 W, aunque puede alcanzar un consumo superior cuando tr
 
 Debemos tener en cuenta que este modelo no incorpora gráficos integrados, por lo que necesitaremos una tarjeta gráfica dedicada.
 
+![Intel](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Intel%20core%20i5-13400f.webp)
+
+
 ### 3.2. Placa base: MSI PRO B760M-P DDR4
 
 Hemos elegido la MSI PRO B760M-P DDR4 porque ofrece compatibilidad con nuestro procesador y dispone de diferentes posibilidades de ampliación.
@@ -56,6 +59,8 @@ Cuenta con cuatro ranuras para memoria RAM DDR4, permitiendo instalar hasta 128 
 Otro aspecto importante es su conexión Ethernet de 2,5 GbE, que supera el requisito mínimo de 1 GbE y proporciona una mayor capacidad de conexión a nuestra red local.
 
 Su formato Micro-ATX también facilita la instalación dentro de nuestra caja.
+
+![Placa base](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Placa%20base%20MSI%20PRO%20B760M-P%20DDR4.webp)
 
 ### 3.3. Memoria RAM: Corsair Vengeance LPX DDR4 3200 MHz (16 GB)
 
@@ -68,6 +73,8 @@ La capacidad seleccionada responde principalmente a una decisión económica, ya
 Sin embargo, nuestros requisitos mínimos establecen 32 GB de memoria RAM y la configuración recomendada contempla 64 GB. Por tanto, los 16 GB actuales representan una configuración inicial que tendremos que ampliar.
 
 Nuestra intención es alcanzar los 32 GB como primera mejora y valorar posteriormente los 64 GB si las necesidades del proyecto lo requieren.
+
+![Mamorai](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Placa%20base%20MSI%20PRO%20B760M-P%20DDR4.webp)
 
 ### 3.4. Fuente de alimentación: Corsair CX650 650 W 80 Plus Bronze
 
