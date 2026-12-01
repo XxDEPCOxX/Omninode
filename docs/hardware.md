@@ -12,6 +12,7 @@ A la hora de elegir los componentes hemos tenido en cuenta cuatro aspectos princ
 | Componente | Modelo | Cantidad | Precio (€) | Enlace |
 |---|---|---|---|---|
 | Intel Core i5 | 13400F | 1 | 335€ |[Intel core i5-13400f](https://www.pccomponentes.com/procesador-intel-core-i5-13400f-2-5-ghz-4-6-ghz) |
+|Placa base MSI PRO| B760M-P| 1 |95,95€| [Placa base MSI PRO B760M-P](https://www.pccomponentes.com/msi-pro-b760m-p-ddr4) |
 | | | | **Total:** | |
 
 ## Justificación de cada componente
