@@ -2,7 +2,10 @@
 
 ## Elección del hardware
 
-> **[POR COMPLETAR]** Explicar qué equipo se ha elegido y por qué (consumo, precio, rendimiento, tamaño). Comparar con 1-2 alternativas descartadas.
+>
+Para nuestro proyecto OmniNode, hemos seleccionado un equipo basado en componentes de gama media que nos permitan montar un servidor local capaz de ejecutar diferentes servicios simultáneamente, como MySQL, Nextcloud, Vaultwarden, Jellyfin, Moodle, Minecraft y otros servicios mediante contenedores.
+
+A la hora de elegir los componentes hemos tenido en cuenta cuatro aspectos principales: el rendimiento necesario para ejecutar varios servicios, el consumo energético, el precio de los componentes y el espacio disponible dentro de la caja.
 
 ## Lista de materiales (BOM)
 
@@ -10,6 +13,8 @@
 |---|---|---|---|---|
 | **[POR COMPLETAR]** | | | | |
 | | | | **Total:** | |
+
+## Justificación de cada componente
 
 ## Consumo y coste de mantenimiento
 
