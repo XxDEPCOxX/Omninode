@@ -32,7 +32,7 @@ La siguiente tabla recoge los componentes seleccionados para construir nuestro s
 | | | | **TOTAL: 1.313,89 €** | |
 
 *Los precios son orientativos y pueden variar dependiendo de la tienda y la disponibilidad.*
-
+*Para obtener mas detalles de los componentes visitar el siguiente [Documento](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/hardware/COMPONENTES%20SELECCIONADOS.pdf)* 
 ## 3. Justificación de los componentes seleccionados
 
 ### 3.1. Procesador: Intel Core i5-13400F
