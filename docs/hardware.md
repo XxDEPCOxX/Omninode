@@ -74,7 +74,7 @@ Sin embargo, nuestros requisitos mínimos establecen 32 GB de memoria RAM y la c
 
 Nuestra intención es alcanzar los 32 GB como primera mejora y valorar posteriormente los 64 GB si las necesidades del proyecto lo requieren.
 
-![Mamorai](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Memoria%20RAM%20Corsair%20Vengeance%20LPX%20DDR4%203200%20Hz.png)
+![Mamoria](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Memoria%20RAM%20Corsair%20Vengeance%20LPX%20DDR4%203200%20Hz.png)
 
 ### 3.4. Fuente de alimentación: Corsair CX650 650 W 80 Plus Bronze
 
@@ -85,6 +85,9 @@ Dispone de certificación 80 Plus Bronze y proporciona hasta 624 W en la línea 
 Hemos elegido esta fuente teniendo especialmente en cuenta la tarjeta gráfica RTX 3060 y la posibilidad de incorporar nuevos dispositivos en el futuro.
 
 Además, al tratarse de un servidor que permanecerá encendido durante muchas horas, consideramos importante disponer de una fuente de alimentación con una eficiencia adecuada.
+
+![Fuente de alimentacion](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Fuente%20de%20alimentaci%C3%B3n%20Corsair%20CX650%20W%2080%20Plus%20Bronze-Photoroom.png)
+
 
 ### 3.5. Tarjeta gráfica: ASUS Dual GeForce RTX 3060 OC V2 (12 GB)
 
@@ -98,6 +101,8 @@ Además, dispone de 3584 núcleos CUDA y utiliza una interfaz PCI Express 4.0.
 
 Aunque una tarjeta gráfica dedicada no es imprescindible para ejecutar la mayoría de los servicios previstos, en nuestro caso también es necesaria para disponer de salida de vídeo, puesto que el Intel Core i5-13400F no incorpora gráficos integrados.
 
+![Tarjeta grafica](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Tarjera%20grafica%20Asus%20Dual%20Gerforce%20RTX%203060%20OC%2012GB%20GDDR6-Photoroom.png)
+
 ### 3.6. Caja: Tempest Airflow Umbra ARGB ATX
 
 Hemos seleccionado la Tempest Airflow Umbra ARGB porque ofrece el espacio necesario para instalar los componentes y dispone de una distribución adecuada para la ventilación.
@@ -110,6 +115,9 @@ También dispone de espacio para instalar hasta dos discos duros de 3,5 pulgadas
 
 Por último, admite tarjetas gráficas de hasta 310 mm, por lo que nuestra RTX 3060 es compatible con sus dimensiones.
 
+
+![Case](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Caja%20Tempest%20Airflow%20Umbra%20ARGB%20ATX%20Cristal%20Templado%20Negra-Photoroom.png)
+
 ### 3.7. Refrigeración: Nfortec Hydrus V2 120
 
 Hemos seleccionado la Nfortec Hydrus V2 120 porque queremos mantener una temperatura adecuada del procesador durante los periodos de funcionamiento prolongados.
@@ -119,6 +127,8 @@ Nuestro servidor ejecutará diferentes servicios y podrá permanecer encendido d
 Este modelo incorpora un radiador de aluminio de 120 mm, un flujo de aire máximo de 62 CFM y una bomba que alcanza las 2600 RPM.
 
 Antes de realizar el montaje, tendremos que comprobar que incluye el sistema de anclaje compatible con el socket LGA 1700 de nuestro procesador.
+
+![Refrigeración liquida](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Nfortec%20Hydrus%20V2%20120%20Blue%20kit%20de%20Refrigeraci%C3%B3n%20L%C3%ADquida-Photoroom.png)
 
 ### 3.8. Almacenamiento: Kingston NV3 500 GB SSD
 
@@ -131,6 +141,8 @@ Alcanza velocidades de lectura de hasta 5000 MB/s y escritura de hasta 3000 MB/s
 Sin embargo, necesitaremos incorporar almacenamiento adicional para guardar fotografías, vídeos, documentos y archivos de los diferentes servicios.
 
 Por este motivo, tenemos previsto añadir un HDD de entre 2 y 4 TB.
+
+![Almacenamiento](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Kingston%20NV3%20500GB%20SSD%20M.2%20NVMe%202280%20PCIe%204.0%203D%20NAND%20-Photoroom.png)
 
 ## 4. Comparación con alternativas descartadas
 
