@@ -11,7 +11,7 @@ A la hora de elegir los componentes hemos tenido en cuenta cuatro aspectos princ
 
 | Componente | Modelo | Cantidad | Precio (€) | Enlace |
 |---|---|---|---|---|
-| Intel Core i5 | 13400F | 1 | 335€ | ![Intel Core i5-13400f](https://www.pccomponentes.com/procesador-intel-core-i5-13400f-2-5-ghz-4-6-ghz) |
+| Intel Core i5 | 13400F | 1 | 335€ |[Intel core i5-13400f](https://www.pccomponentes.com/procesador-intel-core-i5-13400f-2-5-ghz-4-6-ghz) |
 | | | | **Total:** | |
 
 ## Justificación de cada componente
