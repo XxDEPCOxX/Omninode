@@ -47,7 +47,7 @@ Su potencia base es de 65 W, aunque puede alcanzar un consumo superior cuando tr
 
 Debemos tener en cuenta que este modelo no incorpora gráficos integrados, por lo que necesitaremos una tarjeta gráfica dedicada.
 
-![Intel](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Intel%20core%20i5-13400f.webp)
+![Intel](https://github.com/XxDEPCOxX/Omninode/blob/main/docs/imagenes/Intel%20core%20i5-13400f-Photoroom.png)
 
 
 ### 3.2. Placa base: MSI PRO B760M-P DDR4
