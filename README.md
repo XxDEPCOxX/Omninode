@@ -36,7 +36,19 @@ Omninode es un servidor físico de bajo coste que centraliza distintos servicios
 
 | Servicio | Descripción | Estado |
 |---|---|---|
-| **[POR COMPLETAR]** | | Pendiente |
+| **MySQL** | Sistema de gestión de bases de datos relacionales que permitirá almacenar, organizar y administrar información. | Pendiente |
+| **Apache / Nginx** | Servidor web que permitirá alojar páginas web y proporcionar acceso a ellas desde la red local o Internet. | Pendiente |
+| **VPN** | Servicio que permitirá establecer conexiones seguras con nuestra red local desde fuera de casa. | Pendiente |
+| **SSH** | Protocolo que permitirá administrar y controlar remotamente el servidor mediante una terminal. | Pendiente |
+| **Nextcloud** | Plataforma de almacenamiento en la nube privada que permitirá guardar, organizar, sincronizar y compartir archivos, fotografías y vídeos. | Pendiente |
+| **Vaultwarden** | Gestor de contraseñas que permitirá almacenar y administrar credenciales de forma centralizada y segura. | Pendiente |
+| **Monitoring** | Sistema de monitorización que permitirá supervisar el rendimiento del servidor, el consumo de recursos y el estado de los servicios. | Pendiente |
+| **Docker** | Plataforma de contenedores que permitirá instalar, ejecutar y administrar los diferentes servicios de forma independiente. | Pendiente |
+| **Moodle** | Plataforma de aprendizaje virtual que permitirá crear cursos, gestionar usuarios y compartir materiales educativos. | Pendiente |
+| **Jellyfin** | Servidor multimedia que permitirá organizar y reproducir películas, series, música y otros contenidos multimedia. | Pendiente |
+| **Minecraft Server** | Servidor de Minecraft que permitirá crear un mundo multijugador privado para jugar con otros usuarios. | Pendiente |
+| **Pi-hole** | Servicio de filtrado DNS que permitirá bloquear dominios asociados a publicidad y otros contenidos no deseados en la red local. | Pendiente |
+| **Restic** | Herramienta de copias de seguridad que permitirá proteger los datos del servidor y facilitar su recuperación en caso de pérdida. | Pendiente |
 
 ## Hardware
 
