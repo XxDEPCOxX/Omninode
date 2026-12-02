@@ -42,9 +42,16 @@ Omninode es un servidor físico de bajo coste que centraliza distintos servicios
 
 Ver el detalle y la lista de materiales en [`docs/hardware.md`](docs/hardware.md).
 
-| Componente | Modelo | Precio aprox. |
-|---|---|---|
-| **[POR COMPLETAR]** | | |
+| Componente | Modelo | Cantidad |
+|---|---|---:|
+| Procesador | Intel Core i5-13400F | 335,00 € |
+| Placa base | MSI PRO B760M-P DDR4 | 95,95 € |
+| RAM | Corsair Vengeance LPX DDR4 3200 MHz (16 GB) | 171,99 € |
+| Fuente de alimentación | Corsair CX650 650 W 80 Plus Bronze | 59,99 € |
+| Tarjeta gráfica | ASUS Dual GeForce RTX 3060 OC V2 12 GB | 459,99 € |
+| Caja | Tempest Airflow Umbra ARGB ATX | 53,99 € |
+| Refrigeración | Nfortec Hydrus V2 120 | 40,99 € |
+| Almacenamiento | Kingston NV3 500 GB SSD NVMe | 95,99 € |
 
 ## Arquitectura
 
