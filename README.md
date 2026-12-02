@@ -23,14 +23,25 @@ Proyecto de **CFGM** (Proyecto I+D) desarrollado por **Diego David Perez Conde**
 
 ## Descripción
 
-Omninode es un servidor físico de bajo coste que centraliza distintos servicios accesibles de forma remota, como alternativa propia a depender de servicios en la nube.
+OmniNode es un servidor físico de bajo coste que centraliza distintos servicios accesibles de forma remota, como alternativa propia a depender de servicios en la nube.
 
-> **[POR COMPLETAR]** Ampliar con 3-5 líneas: qué problema resuelve, a quién va dirigido y por qué un servidor propio.
+El proyecto busca ofrecer una solución que permita almacenar archivos, gestionar contraseñas, alojar páginas web, administrar bases de datos y disponer de servicios multimedia y educativos desde un único equipo. Está dirigido principalmente a usuarios particulares y pequeños entornos que quieran disponer de sus propios servicios sin depender completamente de plataformas externas. De esta manera, se pretende conseguir un mayor control sobre los datos personales, reducir la dependencia de suscripciones de terceros y aprender a administrar una infraestructura de servidor propia.
 
 ## Objetivos
 
-- **[POR COMPLETAR]** Objetivo general.
-- **[POR COMPLETAR]** Objetivos específicos (coste máximo, servicios mínimos, acceso remoto seguro...).
+- **Objetivo general:** Diseñar, montar y configurar un servidor local de bajo coste capaz de ejecutar diferentes servicios simultáneamente, ofreciendo una alternativa propia a los servicios comerciales en la nube.
+
+- **Objetivos específicos:**
+  - Mantener el presupuesto del proyecto por debajo de los 500 € siempre que sea posible, aprovechando componentes disponibles y buscando alternativas económicas.
+  - Instalar y configurar los servicios principales previstos: Nextcloud, MySQL, Vaultwarden, Jellyfin, Moodle, Minecraft Server, Pi-hole y otros.
+  - Implementar Docker para facilitar la instalación, administración y mantenimiento de los diferentes servicios.
+  - Configurar un sistema de acceso remoto seguro mediante VPN y SSH.
+  - Permitir el almacenamiento, la gestión y el acceso a archivos desde diferentes dispositivos.
+  - Implementar un sistema de copias de seguridad para proteger la información almacenada.
+  - Supervisar el rendimiento del servidor y el consumo de sus recursos.
+  - Optimizar el consumo energético y aprovechar al máximo los componentes del equipo.
+  - Aplicar los conocimientos adquiridos durante el ciclo formativo de Sistemas Microinformáticos y Redes (SMX).
+  - Documentar todo el proceso de montaje, instalación, configuración y puesta en funcionamiento del servidor.
 
 ## Servicios
 
